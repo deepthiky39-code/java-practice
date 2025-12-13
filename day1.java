@@ -1,7 +1,7 @@
-import java.util.*;
-public class day1 {
-    public static void main(String[] args){
-        System.out.println("hello world!");
+// import java.util.*;
+// public class day1 {
+//     public static void main(String[] args){
+//         System.out.println("hello world!");
         //printing name, age and college name
     //    Scanner sc = new Scanner(System.in);
     //    String name = sc.nextLine();
@@ -12,16 +12,16 @@ public class day1 {
     //    System.out.println("Age: " + age);
     //    System.out.println("College: " + college);
 
-    // sum of 2 numbers
-         Scanner sc = new Scanner(System.in);
-         int a = sc.nextInt();
-         int b = sc.nextInt();
-         int sum = a + b;
-         System.out.println("Sum: " + sum);
+//     // sum of 2 numbers
+//          Scanner sc = new Scanner(System.in);
+//          int a = sc.nextInt();
+//          int b = sc.nextInt();
+//          int sum = a + b;
+//          System.out.println("Sum: " + sum);
 
-         int c =a;
-         a=b;
-         b=c;
-         System.out.println("after swapping a & b are:"+a+" "+ b);
-    }
-}
+//          int c =a;
+//          a=b;
+//          b=c;
+//          System.out.println("after swapping a & b are:"+a+" "+ b);
+//     }
+// }
