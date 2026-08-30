@@ -1,5 +1,3 @@
-package lab2;
-
 import java.util.Scanner;
 
 public class Feedback_Character_Count {

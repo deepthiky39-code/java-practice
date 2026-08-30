@@ -1,4 +1,3 @@
-package lab2;
 import java.util.Scanner;
 
 public class Customer_Name_Validation{

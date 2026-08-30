@@ -1,57 +1,43 @@
 package lab3;
 import java.util.Scanner;
-
-public class question1 {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-
-        String[] restaurants = {
-            "A2B",
-            "Barbeque Nation",
-            "Empire",
-            "Meghana Foods",
-            "Burger King"
-        };
-
-        System.out.print("Enter restaurant to search: ");
-        String search = sc.nextLine();
-
-        // Case-insensitive search
-        boolean found = false;
-
-        for (String restaurant : restaurants) {
-            if (restaurant.equalsIgnoreCase(search)) {
-                found = true;
+public class question1{
+    public static void main(String[] args){
+        Scanner s=new Scanner(System.in);
+        String[] restaurants=new String[10];
+        restaurants[0]="A2B";
+        restaurants[1]="Barbeque Nation";
+        restaurants[2]="Empire";
+        restaurants[3]="Meghana Foods";
+        restaurants[4]="Burger King";
+        int totalRestaurants=5;
+ System.out.print("--Available Restaurant List--:");
+        for(int i=0;i<totalRestaurants;i++){
+            System.out.println((i+1)+ ". "+restaurants[i]);
+            }
+            System.out.println("Total Restaurants="+totalRestaurants);
+            String longest=restaurants[0];
+            for(int i=1;i<totalRestaurants;i++){
+            if(restaurants[i].length()>longest.length()){
+                longest=restaurants[i];
+            }
+        }
+        System.out.println("Longest Name="+longest);
+        System.out.println("-----------------------");
+        Scanner scanner=new Scanner(System.in);
+        System.out.print("Enter restaurant name to search:");
+        String searchKey=scanner.nextLine();
+        boolean found=false;
+        for(int i=0;i<totalRestaurants;i++){
+            if(restaurants[i].equalsIgnoreCase(searchKey)){
+                found=true;
                 break;
             }
         }
-
-        if (found) {
-            System.out.println("Restaurant Found");
-        } else {
+        if(found){
+            System.out.println("Restaurant Found(Case-Insensitive search)");
+        }else{
             System.out.println("Restaurant Not Found");
         }
-
-        // Count total restaurants
-        System.out.println("Total Restaurants = " + restaurants.length);
-
-        // Find longest restaurant name
-        String longest = restaurants[0];
-
-        for (String restaurant : restaurants) {
-            if (restaurant.length() > longest.length()) {
-                longest = restaurant;
-            }
-        }
-
-        System.out.println("Longest Name = " + longest);
-
-        // Display restaurant list
-        System.out.println("Available Restaurants:");
-        for (String restaurant : restaurants) {
-            System.out.println(restaurant);
-        }
-
-        sc.close();
+        scanner.close();
     }
 }

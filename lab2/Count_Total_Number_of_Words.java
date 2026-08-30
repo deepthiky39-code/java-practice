@@ -1,5 +1,3 @@
-package lab2;
-
 import java.util.Scanner;
 
 public class Count_Total_Number_of_Words {
